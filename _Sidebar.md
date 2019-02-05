@@ -1,3 +1,3 @@
 * Home
-** Optical Sextant
-** Digital Sextant
+ * Optical Sextant
+ * Digital Sextant
