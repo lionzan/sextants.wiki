@@ -1,5 +1,5 @@
 * [Home](https://github.com/lionzan/Sextants/wiki/)
-    * [What is a Sextant](https://github.com/lionzan/Sextants/wiki/)
+    * [What is a Sextant](https://github.com/lionzan/Sextants/wiki/What-is-a-Sextant)
     * [Optical Sextant](https://github.com/lionzan/Sextants/wiki/Optical-Sextant)
         * [Design](https://github.com/lionzan/Sextants/wiki/)
             * [Frame](https://github.com/lionzan/Sextants/wiki/)
