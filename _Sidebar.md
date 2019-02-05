@@ -1,29 +1,30 @@
 * [Home](https://github.com/lionzan/Sextants/wiki/)
-    * [What is a Sextant](https://github.com/lionzan/Sextants/wiki/What-is-a-Sextant)
-    * [Optical Sextant](https://github.com/lionzan/Sextants/wiki/Optical-Sextant)
-        * [Design](https://github.com/lionzan/Sextants/wiki/)
-            * [Frame](https://github.com/lionzan/Sextants/wiki/)
-            * [Index Arm](https://github.com/lionzan/Sextants/wiki/)
-            * [Mirrors](https://github.com/lionzan/Sextants/wiki/)
-            * [Filters](https://github.com/lionzan/Sextants/wiki/)
-            * [Optics](https://github.com/lionzan/Sextants/wiki/)
-        * [Construction](https://github.com/lionzan/Sextants/wiki/)
-            * [Acrylic Cut](https://github.com/lionzan/Sextants/wiki/)
-            * [Assembly](https://github.com/lionzan/Sextants/wiki/)
-        * [Test](https://github.com/lionzan/Sextants/wiki/)
-        * [Use](https://github.com/lionzan/Sextants/wiki/)
-    * [Digital Sextant](https://github.com/lionzan/Sextants/wiki/Digital-Sextant)
-        * [Principles](https://github.com/lionzan/Sextants/wiki/)
-        * [Modules](https://github.com/lionzan/Sextants/wiki/)
-            * [Arduino Pro Mini](https://github.com/lionzan/Sextants/wiki/)
-            * [MPU9250](https://github.com/lionzan/Sextants/wiki/)
-            * [OLED](https://github.com/lionzan/Sextants/wiki/)
-            * [Power](https://github.com/lionzan/Sextants/wiki/)
-        * [Making the Pieces Work](https://github.com/lionzan/Sextants/wiki/)
-            1. [Arduino](https://github.com/lionzan/Sextants/wiki/)
-            2. [Screen](https://github.com/lionzan/Sextants/wiki/)
-            3. [MPU](https://github.com/lionzan/Sextants/wiki/)
-        * [Code](https://github.com/lionzan/Sextants/wiki/)
-        * [User Interface](https://github.com/lionzan/Sextants/wiki/)
-        * [Case Construction](https://github.com/lionzan/Sextants/wiki/)
+    * [[What is a Sextant]]
+    * [[Optical Sextant]]
+        * [[Design]]
+            * [[Frame]]
+            * [[Index Arm]]
+            * [[Mirrors]]
+            * [[Filters]]
+            * [[Optics]]
+        * [[Construction]]
+            * [[Acrylic Cut]]
+            * [[Assembly]]
+        * [[Test]]
+        * [[Use]]
+    * [[Digital Sextant]]
+        * [[Principles]]
+        * [[Modules]]
+            * [[Arduino Pro Mini]]
+            * [[MPU9250 9-axis MEPS]]
+            * [[OLED Display]]
+            * [[Power Module]]
+        * [[Making it Work]]
+            1. [[Connecting Arduino]]
+            2. [[Connecting Screen]]
+            3. [[Connecting MPU]]
+            4. [[Connecting it All]]
+        * [[Code]]
+        * [[User Interface]]
+        * [[Case Construction]]
 
