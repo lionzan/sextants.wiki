@@ -2,8 +2,8 @@
 * [MPU9250 9-axis IMU and Arduino](https://www.lucidar.me/en/inertial-measurement-unit/mpu-9250-and-arduino-9-axis-imu/)
 * [Using the MPU9250 to get real-time motion data](https://www.hackster.io/30503/using-the-mpu9250-to-get-real-time-motion-data-08f011)
 * [MPU6050 Examples](https://github.com/jrowberg/i2cdevlib/blob/master/Arduino/MPU6050/examples/MPU6050_DMP6/MPU6050_DMP6.ino)
-* [Tutorial 4]()
-* [Tutorial 5]()
+* [MPU9255](https://forum.arduino.cc/index.php?topic=418665.0)
+* [MPU6050](https://playground.arduino.cc/Main/MPU-6050)
 ### Calibration
 * [Compass and Accelerometer Calibration](https://thecavepearlproject.org/2015/05/22/calibrating-any-compass-or-accelerometer-for-arduino/
 )
@@ -14,4 +14,5 @@
 * [Attitude (Declination)](http://www.chrobotics.com/library/attitude-estimation)
 ### General
 * [Affordable 9-DoF Sensor Fusion](https://github.com/kriswiner/MPU6050/wiki/Affordable-9-DoF-Sensor-Fusion)
+* [MPU9255 Datasheet](https://stanford.edu/class/ee267/misc/MPU-9255-Datasheet.pdf)
 
