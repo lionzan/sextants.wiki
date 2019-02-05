@@ -22,6 +22,7 @@
             * [[MPU9250 9-axis MEPS]]
             * [[OLED Display]]
             * [[Power Module]]
+            * [[LCD Blackout Panel]]
         * [[Making it Work]]
             1. [[Connecting Arduino]]
             2. [[Connecting Screen]]
