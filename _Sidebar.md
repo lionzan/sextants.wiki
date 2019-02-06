@@ -1,4 +1,4 @@
-* [Home](https://github.com/lionzan/Sextants/wiki/)
+* [Sextants Wiki](https://github.com/lionzan/Sextants/wiki/)
     * [[What is a Sextant]]
     * [[Optical Sextant]]
         * [[Design]]
