@@ -31,4 +31,6 @@
         * [[Code]]
         * [[User Interface]]
         * [[Case Construction]]
+    * [[Miscellaneous]]
+        * [[Weather]]
 
