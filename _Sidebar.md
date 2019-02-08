@@ -28,6 +28,7 @@
             2. [[Connecting Screen]]
             3. [[Connecting MPU]]
             4. [[Connecting it All]]
+        * [[Hardware]]
         * [[Code]]
         * [[User Interface]]
         * [[Case Construction]]
