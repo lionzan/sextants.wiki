@@ -23,7 +23,8 @@ RXD ----- TXO
 
 I mistakenly connected TX --- TX and RX --- RX :(
 
-> Now working and uploading correctly! To the next one 
+> Now working and uploading correctly! To the next one...
+**[[Connecting the Screen]]!**
 
 
 
