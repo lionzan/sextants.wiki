@@ -11,6 +11,7 @@
     * [LiPO Battery 240mAh](https://www.ebay.co.uk/itm/123231648240)
     * [LiPO Battery Charger with protection](https://www.ebay.co.uk/itm/132655506326)
     * [0.15W Solar panel](https://www.ebay.co.uk/itm/163463274541)
+    * [Wireless Charging Receiver](https://www.ebay.co.uk/itm/Qi-Wireless-Charging-Receiver-Pad-Kit-for-Universal-Micro-USB-Android-Mobile-TR/153120858595)
 * Buttons
     * [Multicolor Waterproof Buttons](https://www.ebay.co.uk/itm/264086091296)
     * [Black Waterproof Buttons](https://www.ebay.co.uk/itm/Durable-10pcs-12mm-Waterproof-momentary-ON-OFF-Push-button-Mini-Round-Switch-T/122926368276)
