@@ -30,3 +30,15 @@ If this does not work, then connect dc with GND (instead of pin 9) and try this 
 I followed [this thread](http://forum.arduino.cc/index.php?topic=289282.msg2028189) then [this thread](http://forum.arduino.cc/index.php?topic=252207.0) and I got the logic of connecting pins and declaring them for u8.
 
 Finally from [this one](http://forum.arduino.cc/index.php?topic=448330.0) I got the idea to set the (missing) CS pin to none in the u8 library call... and it worked! Well, almost, there is some odd pixels on on the far right.
+
+So at the moment the connections are as follows:
+* GND - GND
+* VCC - VCC
+* SCL - 13
+* SDA - 11 
+* RST - 8
+* D/C - 9
+
+I noticed that by disconnecting and reconnecting D/C and then resetting PRO MINI the noise on the sides disappears
+
+![Image](https://photos.app.goo.gl/NdTwxScBMXoRrbRi6)
