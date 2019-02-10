@@ -30,6 +30,7 @@
             3. [[Connecting MPU]]
             4. [[Connecting it All]]
         * [[Hardware]]
+        * [[Data]]
         * [[Code]]
         * [[User Interface]]
         * [[Case Construction]]
