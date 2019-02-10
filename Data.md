@@ -15,3 +15,35 @@ If we wanted to include also the sun it would be more complex since the relative
 This is tricky because it doesn't follow any specific pattern and it changes in time and position. Fortunately the changes in a year are minimal, and declination is provided by complex forecasting models by NASA. 
 
 We will use a very rough approximation through interpolation on a grid of points on the planet surface. We will use a very coarse grid, since for each point we will need to store an angle ranging between +/- 60. Yes it's not an error, declination can get very high in proximity of the Poles. Using a 1 minute precision, we will need (60+60)*60 = 7200 steps, corresponding to less than 13 bits. For the sake of simplicity we will use an int for each, which allows a range from -32,768 to 32,767, and we will then calculate the corresponding degrees and minutes, so to avoid calculations with real numbers as far as we can, for the sake of speed.
+
+The grid will be -180 to +179 (longitude) X -65 to +75 (latitude). We will not extend latitude beyond +/- 60 because we don't expect to be sailing that close to the Poles! 75N is higher North than Cape Nord and Alaska, whereas 65S is the latitude of Antarctica at Drake Straight. The total number of points will be (180+180)*(75+1+65) = 50760!!! That's impossible, not enough room on Arduino. 
+
+> Coarser!
+
+Every 5 degrees: 360/5 * (75/5 + 1 + 65/5) = 72 * 29 = 2088 ... possibly still too many!
+
+Every 10 degrees: 36 * (14+1) = 540 ... that might be right!
+
+if every 10 degrees, with that subdivision we would use points on 10*n+5 latitude, with n in [-7, +7], thus skipping the equator, but not a big deal, there's nothing special there from the declination perspective!
+
+So we're going to use 540 integers and then interpolate. We will avoid any adjustment for time, and we will instead upload a new declination table every year.
+
+|15X36|Long|1|2|...|19||35|36|
+|---|---|---|---|---|---|---|---|---|
+|**Lat**||-180|-170|...|0|...|160|170|
+|**1**|-65|
+|**2**|-55|
+|**3**|-45|
+|**4**|-35|
+|**5**|-25|
+|**6**|-15|
+|**7**|-5|
+|**8**|5|
+|**9**|15|
+|**10**|25|
+|**11**|35|
+|**12**|45|
+|**13**|55|
+|**14**|65|
+|**15**|75|
+
