@@ -7,6 +7,8 @@
 * OLED Displays
     * [OLED Display - White](https://www.ebay.co.uk/itm/128X64-0-96-OLED-I2C-IIC-Serial-LCD-LED-SSD-for-Arduino-Display-Module-SSD1306/292734278234)
     * [OLED Display - Blue](https://www.ebay.co.uk/itm/0-96-I2C-IIC-Serial-128-64-OLED-LCD-Screen-LED-Display-Module-for-Arduino/112934969503)
+* Clock
+    * [DS3231 Precision Clock](https://www.ebay.co.uk/itm/DS3231-RTC-Precision-Board-Real-Time-Clock-Module-for-Arduino-Raspberry-Pi/262828567746)
 * Power
     * [LiPO Battery 240mAh](https://www.ebay.co.uk/itm/123231648240)
     * [LiPO Battery Charger with protection](https://www.ebay.co.uk/itm/132655506326)
