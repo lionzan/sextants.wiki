@@ -21,6 +21,7 @@
             * [[Arduino Pro Mini]]
             * [[MPU9250 9-axis MEPS]]
             * [[OLED Display]]
+            * [[Clock Module]]
             * [[Power Module]]
             * [[LCD Blackout Panel]]
         * [[Making it Work]]
