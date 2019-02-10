@@ -15,15 +15,30 @@ Next step, connect the board to [Arduino Create](https://create.arduino.cc). Cre
 
 Well it was a wrong connection and it didn't work. I spent more than an hour searching and i almost got to installing a new bootloader, when instead I did just a very simple mistake in the connections... here's the right scheme:
 
-USB ----- Pro mini
-GND ----- GND
-VCC ----- VCC
-TXD ----- RXI
-RXD ----- TXO
+USB|Pro mini
+---|---
+GND|GND
+VCC|VCC
+TXD|RXI
+RXD|TXO
 
 I mistakenly connected TX --- TX and RX --- RX :(
 
-> Now working and uploading correctly! To the next one...
+> Now working and uploading correctly!
+
+But... it does not auto reset at upload. I lived with it for a while, by pressing reset immediately after launching upload, but it's not the right way. 👎 
+
+the right way is to connect also the 5th pin marked XXX
+
+USB|Pro mini
+---|---
+GND|GND
+VCC|VCC
+TXD|RXI
+RXD|TXO
+XXX|XXX
+
+To the next one...
 **[[Connecting Screen]]!**
 
 
