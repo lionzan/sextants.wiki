@@ -4,6 +4,7 @@
 * [MPU6050 Examples](https://github.com/jrowberg/i2cdevlib/blob/master/Arduino/MPU6050/examples/MPU6050_DMP6/MPU6050_DMP6.ino)
 * [MPU9255](https://forum.arduino.cc/index.php?topic=418665.0)
 * [MPU6050](https://playground.arduino.cc/Main/MPU-6050)
+* [Realtime planet tracking](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
 ### Calibration
 * [Compass and Accelerometer Calibration](https://thecavepearlproject.org/2015/05/22/calibrating-any-compass-or-accelerometer-for-arduino/
 )
