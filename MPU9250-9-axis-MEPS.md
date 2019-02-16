@@ -5,6 +5,7 @@
 * [MPU9255](https://forum.arduino.cc/index.php?topic=418665.0)
 * [MPU6050](https://playground.arduino.cc/Main/MPU-6050)
 * [Realtime planet tracking](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
+* It looks this might be the right one[Sparkfun arduino lib](https://github.com/sparkfun/SparkFun_MPU-9250_Breakout_Arduino_Library)
 ### Calibration
 * [Compass and Accelerometer Calibration](https://thecavepearlproject.org/2015/05/22/calibrating-any-compass-or-accelerometer-for-arduino/
 )
