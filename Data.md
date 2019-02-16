@@ -1,6 +1,6 @@
 The key to success is to store all the information about starts positions and magnetic declination in the most efficient possible way since Arduino does not have much memory to play with.
 
-### Starts
+### Stars
 
 Each star needs a position on the sky at a specific instant T0 in time and then the actual position can be calculated easily by time elapsed from that instant T0.
 
@@ -9,6 +9,10 @@ There are 19 stars which are relevant for astronomical navigation and for each o
 ### Sun
 
 If we wanted to include also the sun it would be more complex since the relative position Sun-Earth doesn't repeat exactly every year for the gravitational effect of the other planets. In a way, the Sun appears to be slightly wobbling year after year which requires more information and calculations.
+
+### Planets
+
+There might be the chance to include also planets in our scope, see [Calculation of Planets Ascension and Declination](https://www.hackster.io/30506/calculation-of-right-ascension-and-declination-402218)
 
 ### Magnetic Declination
 
