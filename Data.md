@@ -12,7 +12,10 @@ If we wanted to include also the sun it would be more complex since the relative
 
 ### Planets
 
-There might be the chance to include also planets in our scope, see [Calculation of Planets Ascension and Declination](https://www.hackster.io/30506/calculation-of-right-ascension-and-declination-402218)
+There might be the chance to include also planets in our scope, see 
+
+* [Planet Tracking](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
+*[Calculation of Planets Ascension and Declination](https://www.hackster.io/30506/calculation-of-right-ascension-and-declination-402218)
 
 ### Magnetic Declination
 
