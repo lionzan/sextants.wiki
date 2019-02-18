@@ -5,3 +5,4 @@
 ### Calibration
 
 [Calibrating](https://thecavepearlproject.org/2015/05/22/calibrating-any-compass-or-accelerometer-for-arduino/)
+[Calibrate Magnetometer](https://appelsiini.net/2018/calibrate-magnetometer/)
