@@ -26,6 +26,7 @@
             * [[LCD Blackout Panel]]
         * [[Making it Work]]
             1. [[Connecting Arduino]]
+            2. [[Multiple Arduinos]]
             2. [[Connecting Screen]]
             3. [[Connecting MPU]]
             4. [[Connecting it All]]
