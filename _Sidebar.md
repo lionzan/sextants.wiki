@@ -1,6 +1,7 @@
 * [Sextants Wiki](https://github.com/lionzan/Sextants/wiki/)
     * [[What is a Sextant]]
     * [[Optical Sextant]]
+        * [[Design Constraints]]
         * [[Design]]
             * [[Frame]]
             * [[Index Arm]]
