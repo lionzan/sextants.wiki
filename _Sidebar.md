@@ -10,6 +10,7 @@
         * [[Construction]]
             * [[Acrylic Cut]]
             * [[Assembly]]
+        * [[LCD Shutter Code]]
         * [[Test]]
         * [[Use]]
     * [[Digital Sextant]]
