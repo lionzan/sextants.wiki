@@ -1,3 +1,7 @@
+### Tutorials
+* [Excellent Tutorial](http://www.stjarnhimlen.se/comp/tutorial.html)
+* [Planet Tracking](https://paulplusx.wordpress.com/2016/03/01/rtpts/)
+
 ### Data Sources
 * [NASA Ephemerides](ftp://ssd.jpl.nasa.gov/pub/eph/planets/ascii/)
 * [JPL DE Ephemerides](https://www.projectpluto.com/jpl_eph.htm#getting_de)
