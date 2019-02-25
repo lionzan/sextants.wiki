@@ -6,6 +6,8 @@
 * [MPU6050](https://playground.arduino.cc/Main/MPU-6050)
 * [Realtime planet tracking](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
 * It looks this might be the right one[Sparkfun arduino lib](https://github.com/sparkfun/SparkFun_MPU-9250_Breakout_Arduino_Library)
+*[HowToMechatronics Turtorial](https://howtomechatronics.com/how-it-works/electrical-engineering/mems-accelerometer-gyrocope-magnetometer-arduino/) with different code
+
 ### Calibration
 * [Compass and Accelerometer Calibration](https://thecavepearlproject.org/2015/05/22/calibrating-any-compass-or-accelerometer-for-arduino/
 )
