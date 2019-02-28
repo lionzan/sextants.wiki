@@ -5,13 +5,13 @@ The master uses several I2C inputs
 * OLED via I2C - normal I2C slave display OR I2C slave with MiniPro
 * Ephemerides data stored on an EEPROM via I2C
 
-Activities
+**Master Activities**
 * I2C data exchange via Wire
-* 3 buttons with anti-bounce
-* multiple operating functions
+* 3 buttons with anti-bounce (possibly with separate I2C MiniPro unit for buttons?)
+* multiple operating functions logic
 * clock data interpretation
 * EEPROM data access and update
-* display in multiple modes
+* control display in multiple modes
 * YPR stabilisation - done on I2C slave module with MiniPro
 
 ### YPR I2C Slave
