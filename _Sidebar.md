@@ -31,6 +31,7 @@
             2. [[Multiple Arduinos]]
             2. [[Connecting Screen]]
             3. [[Connecting MPU]]
+            4. [[Connecting Buttons]]
             4. [[Connecting it All]]
         * [[Hardware]]
         * [[Data]]
