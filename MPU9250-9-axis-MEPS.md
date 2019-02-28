@@ -1,11 +1,12 @@
 ### Tutorials
 * [MPU9250 9-axis IMU and Arduino](https://www.lucidar.me/en/inertial-measurement-unit/mpu-9250-and-arduino-9-axis-imu/)
 * [Using the MPU9250 to get real-time motion data](https://www.hackster.io/30503/using-the-mpu9250-to-get-real-time-motion-data-08f011)
-* [MPU6050 Examples](https://github.com/jrowberg/i2cdevlib/blob/master/Arduino/MPU6050/examples/MPU6050_DMP6/MPU6050_DMP6.ino)
+* [MPU6050 Examples by J Rowberg](https://github.com/jrowberg/i2cdevlib/blob/master/Arduino/MPU6050/examples/MPU6050_DMP6/MPU6050_DMP6.ino)
 * [MPU9255](https://forum.arduino.cc/index.php?topic=418665.0)
 * [MPU6050](https://playground.arduino.cc/Main/MPU-6050)
 * [Realtime planet tracking](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
-* It looks this might be the right one [Sparkfun arduino lib](https://github.com/sparkfun/SparkFun_MPU-9250_Breakout_Arduino_Library)
+* It looks this might be the right one [Updated Kris Winer work](https://github.com/hideakitai/MPU9250)
+* [Sparkfun arduino lib](https://github.com/sparkfun/SparkFun_MPU-9250_Breakout_Arduino_Library)
 * [HowToMechatronics Turtorial](https://howtomechatronics.com/how-it-works/electrical-engineering/mems-accelerometer-gyrocope-magnetometer-arduino/) with different code
 
 ### Calibration
