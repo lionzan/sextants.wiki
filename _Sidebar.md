@@ -24,6 +24,7 @@
             * [[MPU9250 9-axis MEPS]]
             * [[OLED Display]]
             * [[Clock Module]]
+            * [[Memory Module]]
             * [[Power Module]]
             * [[LCD Blackout Panel]]
         * [[Making it Work]]
