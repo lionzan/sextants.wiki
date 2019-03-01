@@ -15,7 +15,30 @@ If we wanted to include also the sun it would be more complex since the relative
 There might be the chance to include also planets in our scope, see 
 
 * [Planet Tracking](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
-*[Calculation of Planets Ascension and Declination](https://www.hackster.io/30506/calculation-of-right-ascension-and-declination-402218)
+* [Calculation of Planets Ascension and Declination](https://www.hackster.io/30506/calculation-of-right-ascension-and-declination-402218)
+* [Orbital Elements](https://en.wikipedia.org/wiki/Orbital_elements)
+* [Planet Elements calculations](http://www.iausofa.org/2016_0503_C/sofa/plan94.c)
+
+The Heliocentric Planet Orbital Elements Referred to the Mean Equinox and Ecliptic of Date are (Example for Mercury on Jan -12 2013)
+
+|Planet|Julian Date|Inclination (Deg)|Longitude Ascension Node (deg)|Longitude Perihelion (deg)|Mean Distance (au)|Daily Motion (Deg)|Eccentricity|Mean Longitude (Deg)|
+|---|---|---|---|---|---|---|---|---|
+|MERCURY|2456280.5|7.0053|48.485|77.658|0.38710|4.09232|0.205636|191.7001|
+
+we just need one set of elements per planet at a fixed date, then we will be able to calculate position at current date.
+
+With this conditions there are actually just 7 floats per planet and date. The Memory Table for the Planet Elements is as follows:
+
+|Variable|Calculation|Notes|
+|---|---|---|
+|ELE_ADDR|ELE_BASE + pla * ELE_SIZE + eleInd * 4
+|ELE_BASE||Base address of Elements table
+|eleTabSize|ELE_SIZE * 9| 9 planets
+|ELE_SIZE|7*4|7 elements * 4 bytes|
+|ELE_DATE| 2451545.0|1st January 2000, 12noon in J2000|
+|pla|[0..8]|Mercury, Venus, Earth+Moon, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto|
+|eleInd|[0...7]|Inclination (Deg), Longitude Ascension Node (deg), Longitude Perihelion (deg), Mean Distance (au), Daily Motion (Deg), Eccentricity, Mean Longitude (Deg)|
+
 
 ### Magnetic Declination
 
