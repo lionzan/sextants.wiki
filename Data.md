@@ -16,8 +16,8 @@ There are 56 stars which are relevant for astronomical navigation and for each o
 |0x04|Declination|float|4||
 |0x08|Apparent Magnitude|float|4||
 |0x0C|Identifier|char|6||
-|0x12|Name|char|14||
-|0x20|TOTAL SIZE|byte|0X20||
+|0x12|Name|char|13||
+|0x20|TOTAL SIZE|byte|0x1F||
 
 |Variable|Calculation|Notes|
 |---|---|---|
@@ -58,13 +58,12 @@ The data structure and memory map for the Planet Elements is as follows:
 |0x10|Daily Motion (Deg)|float|4||
 |0x14|Eccentricity|float|4||
 |0x18|Mean Longitude (Deg)|float|4||
-|0x1C|Planet Name|char|3|Mer, Ven, EaMo, Mar, Jup, Sat, Ura, Nep, Plu|
-|0X1F|AVAILABLE|byte|1|Byte available for future use|
-|0x20|TOTAL SIZE|byte|0X20||
+|0x1C|Planet Name|char|3|[Mer, Ven, EaM, Mar, Jup, Sat, Ura, Nep, Plu]|
+|0X1F|TOTAL SIZE|byte|0x1F||
 
 
 |Variable|Calculation|Value|Notes|
-|---|---|---|
+|---|---|---|---|
 |ELE_ADDR|ELE_BASE + pla * ELE_SIZE||we will get the entire array at once, no need to address the individual element)
 |ELE_BASE|||Base address of Elements table
 |ELE_PLA||9|9 planets|
@@ -126,7 +125,33 @@ Should we use a 512kbit EEPROM we will be able to expand the Declination tables 
 
 It might be useful to keep the Declination data separate from the astronomical data, so we will keep them on 2 separate EEPROMS.
 
-***Tools
+### Base Addresses
+|Data Type|Base Address|Unit Size|Records|Total Size|Notes|
+|---|---|---|---|---|---|
+|Available|0x0000|||0x0800||
+|Stars|0x0800|0x20|56|0x0700||
+|Available|0x0F00|0x20||0x0900||
+|Planets|0x1800|0x20|9|0x0120||
+|Sun|0x1920|0x20|1|0x0020||
+|Available|0x1940|0x20||0x00C0||
+|Declination|0x1A00|0x08|2,088|0x4140||
+|Available|0x5B40|||0x24C0||
+|Last Address|0x7FFF|
+
+### Writing Data to the EEPROM
+We'll write data via serial port with a structure to tell where to store the data.
+
+|Byte|Content|Type|Size|Note|
+|---|---|---|---|---|
+||Header Block|||
+|0x00|Action|integer|2|00=read, 01=write, FF=clear|
+|0x02|Base Address|integer|2|
+|0x04|Unit Size|integer|2|
+|0x06|Number of Records|integer|2|
+||Data Block|||
+|0x06|...|
+
+### Tools
 * [Julian Date Converter](https://aa.usno.navy.mil/data/docs/JulianDate.php)
 * [Dec-Hex Converter](https://www.binaryhexconverter.com/hex-to-decimal-converter)
 * [Star Data Query](http://simbad.u-strasbg.fr/simbad/sim-fid)
