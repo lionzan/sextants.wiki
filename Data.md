@@ -58,3 +58,10 @@ So we're going to use 540 integers and then interpolate. We will avoid any adjus
 |**14**|65|
 |**15**|75|
 
+> UPDATE - since we're now going to use an EEPROM to store data, the limitation above is looser.
+We could use either a 256kbit EEPROM or a 512kbit.
+
+I got my hands on a 256kbit, which allows for 64k of data, that is 16,000 floats
+
+
+
