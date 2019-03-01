@@ -66,19 +66,10 @@ So we're going to use 540 integers and then interpolate. We will avoid any adjus
 |---|---|---|---|---|---|---|---|---|
 |**Lat**||-180|-170|...|0|...|160|170|
 |**1**|-65|
-|**2**|-55|
-|**3**|-45|
-|**4**|-35|
-|**5**|-25|
-|**6**|-15|
+|**...**|...|
 |**7**|-5|
 |**8**|5|
-|**9**|15|
-|**10**|25|
-|**11**|35|
-|**12**|45|
-|**13**|55|
-|**14**|65|
+|**...**|...|
 |**15**|75|
 
 > UPDATE - since we're now going to use an EEPROM to store data, the limitation above is looser.
