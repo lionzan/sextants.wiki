@@ -25,6 +25,7 @@ There are 56 stars which are relevant for astronomical navigation and for each o
 |STA_BASE||Base address of stars table|
 |STA_SIZE|32|Size for the full data structure 32 bytes|
 |STA_NUM|56|Total number of stars|
+|sta||Index of star|
 |staTabSize|STA_NUM * STA_SIZE|total size 1792 bytes, next base address + 0x0700|
 
 ### Sun
@@ -122,3 +123,11 @@ Here's the data structure and memory map.
 |lat|[-65 ... +70] step 5|total (75+65)/5+1=29|
 
 Should we use a 512kbit EEPROM we will be able to expand the Declination tables up to the N and S poles and possibly make the deltas smaller. But we will not discuss it now.
+
+It might be useful to keep the Declination data separate from the astronomical data, so we will keep them on 2 separate EEPROMS.
+
+***Tools
+* [Julian Date Converter](https://aa.usno.navy.mil/data/docs/JulianDate.php)
+* [Dec-Hex Converter](https://www.binaryhexconverter.com/hex-to-decimal-converter)
+* [Star Data Query](http://simbad.u-strasbg.fr/simbad/sim-fid)
+
