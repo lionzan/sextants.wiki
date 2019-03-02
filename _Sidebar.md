@@ -16,6 +16,7 @@
         * [[Use]]
     * [[Digital Sextant]]
         * [[Digital Sextant Principles]]
+        * [[Digital Sextant Specs]]
         * [[Digital Sextant Data Sources]]
             * [[Stars Position - Ephemerides]]
             * [[Magnetic Declination]]
