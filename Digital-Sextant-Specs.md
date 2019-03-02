@@ -2,7 +2,11 @@
 * [Main Functions](#main-functions)
 
 ## Main Functions
-* [Starfinder](#starfinder)
+
+> * [Starfinder](#starfinder)
+> * [Artificial Horizon](#artificial-horizon)
+> * [Position Fix](#position-fix)
+
 
 ### Starfinder
 
