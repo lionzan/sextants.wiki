@@ -36,6 +36,7 @@ If we wanted to include also the sun it would be more complex since the relative
 
 * [Planet Tracking](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
 * [Calculation of Planets Ascension and Declination](https://www.hackster.io/30506/calculation-of-right-ascension-and-declination-402218)
+* [Source of Calculation above](http://www.stargazing.net/kepler/ellipse.html)
 * [Orbital Elements](https://en.wikipedia.org/wiki/Orbital_elements)
 * [NASA Planet Elements 1800ASD-2050AD](https://ssd.jpl.nasa.gov/txt/p_elem_t1.txt)
 * [NASA Planets Position formulas](https://ssd.jpl.nasa.gov/txt/aprx_pos_planets.pdf)
