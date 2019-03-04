@@ -41,6 +41,8 @@ If we wanted to include also the sun it would be more complex since the relative
 * [Orbital Elements](https://en.wikipedia.org/wiki/Orbital_elements)
 * [NASA Planet Elements 1800ASD-2050AD](https://ssd.jpl.nasa.gov/txt/p_elem_t1.txt)
 * [NASA Planets Position formulas](https://ssd.jpl.nasa.gov/txt/aprx_pos_planets.pdf)
+* [NASA Ephemerides](https://ssd.jpl.nasa.gov/?ephemerides)
+
 
 Planet position can be determined by the Planet Orbital Elements, which are given at a specific date e.g. J2000 and then can be used to calculate the position at any date.
 
