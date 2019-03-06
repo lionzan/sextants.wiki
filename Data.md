@@ -28,10 +28,6 @@ There are 56 stars which are relevant for astronomical navigation and for each o
 |sta||Index of star|
 |staTabSize|STA_NUM * STA_SIZE|total size 1792 bytes, next base address + 0x0700|
 
-### Sun
-
-If we wanted to include also the sun it would be more complex since the relative position Sun-Earth doesn't repeat exactly every year for the gravitational effect of the other planets. In a way, the Sun appears to be slightly wobbling year after year which requires more information and calculations.
-
 ### Planets
 
 * [Planet Tracking](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
@@ -77,6 +73,22 @@ The data structure and memory map for the Planet Elements is as follows:
 |ELE_DATE|2451545.0|1st January 2000, 12noon in J2000|
 |pla|[0..8]|Mercury, Venus, Earth+Moon, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto|
 |eleInd|[0...7]|Inclination (Deg), Longitude Ascension Node (deg), Longitude Perihelion (deg), Mean Distance (au), Daily Motion (Deg), Eccentricity, Mean Longitude (Deg)|
+
+### Sun
+
+For the Sun position we just need to use the Planetary position (above) for the Earth and change sign
+
+### Moon
+
+That's hard, even with elements, the precision is very low unless using hundreds of parameters. Worth thinking but not implemented yet.
+
+[Moon position from elements to 2 arcminutes](http://www.stjarnhimlen.se/comp/ppcomp.html#9)
+[Moon to 4 arcminutes](http://www.stargazing.net/kepler/moon2.html)
+
+[Conversion to Azimutal and Topocentric](http://www.stjarnhimlen.se/comp/ppcomp.html#13)
+[Apparent size](http://www.stjarnhimlen.se/comp/ppcomp.html#15)
+[Rise and Set times](http://www.stjarnhimlen.se/comp/riset.html)
+
 
 
 ### Magnetic Declination
