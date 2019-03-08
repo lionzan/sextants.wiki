@@ -17,4 +17,6 @@ The master uses several I2C inputs
 ### YPR I2C Slave
 The YPR slave incorporates a MiniPro and MPU9250, to perform all the calculations to stabilise the reading from the MPU to be useable. The calculations are based upon Mahony Madgwick algorthms. The YPR returns Yaw Pitch Roll via I2C on demand.
 
+
+
  
