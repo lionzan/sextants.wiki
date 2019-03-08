@@ -21,7 +21,7 @@
 * **Parameter Setup** mode (excluding **Horizon Setup** and **Magnetic Calibration** modes)
     * L or H short - decrement/increment digit
     * L or H long - same as short
-    * L+H – back to **Starfinder** or **Results**
+    * L+H – exit *Setup** and back to **Starfinder** or **Results**
     * OK short – cycle across digits
     * OK long – confirm and go to next parameter
 * **Horizon Setup** mode
@@ -30,9 +30,11 @@
     * OK short – don't change and go to next parameter
     * OK long – confirm and go to next parameter
 * **Magnetic Calibration**
+    * L+H – exit *Setup** and back to **Starfinder** or **Results**
     * OK short – start magnetic calibration
     * OK long – confirm and go to next parameter
 * **Z Calibration**
+    * L+H – exit *Setup** and back to **Starfinder** or **Results**
     * OK short – start Z calibration – which is a long period in a fixed position (within a non-inertial reference system)
     * OK short – stop Z calibration
     * OK long – confirm and go to next parameter
