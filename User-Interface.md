@@ -21,7 +21,7 @@
 * **Parameter Setup** mode (excluding **Horizon Setup** and **Magnetic Calibration** modes)
     * L or H short - decrement/increment digit
     * L or H long - same as short
-    * L+H – exit *Setup** and back to **Starfinder** or **Results**
+    * L+H – exit **Setup** and back to **Starfinder** or **Results**
     * OK short – cycle across digits
     * OK long – confirm and go to next parameter
 * **Horizon Setup** mode
