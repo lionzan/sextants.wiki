@@ -49,6 +49,48 @@ That's hard, even with elements, the precision is very low unless using hundreds
 * [Moon position from elements to 2 arcminutes](http://www.stjarnhimlen.se/comp/ppcomp.html#9)
 * [Moon to 4 arcminutes](http://www.stargazing.net/kepler/moon2.html)
 
+Orbital elements of the Moon:
+*    N = 125.1228 - 0.0529538083 * d
+*    i = 5.1454
+*    w = 318.0634 + 0.1643573223 * d
+*    a = 60.2666  (Earth radii)
+*    e = 0.054900
+*    M = 115.3654 + 13.0649929509 * d
+
+First compute:
+*    Ms, Mm             Mean Anomaly of the Sun and the Moon
+*    Nm                 Longitude of the Moon's node
+*    ws, wm             Argument of perihelion for the Sun and the Moon
+*    Ls = Ms + ws       Mean Longitude of the Sun  (Ns=0)
+*    Lm = Mm + wm + Nm  Mean longitude of the Moon
+*    D = Lm - Ls        Mean elongation of the Moon
+*    F = Lm - Nm        Argument of latitude for the Moon
+
+Add these terms to the Moon's longitude (degrees):
+*    -1.274 * sin(Mm - 2*D)          (the Evection)
+*    +0.658 * sin(2*D)               (the Variation)
+*    -0.186 * sin(Ms)                (the Yearly Equation)
+*    -0.059 * sin(2*Mm - 2*D)
+*    -0.057 * sin(Mm - 2*D + Ms)
+*    +0.053 * sin(Mm + 2*D)
+*    +0.046 * sin(2*D - Ms)
+*    +0.041 * sin(Mm - Ms)
+*    -0.035 * sin(D)                 (the Parallactic Equation)
+*    -0.031 * sin(Mm + Ms)
+*    -0.015 * sin(2*F - 2*D)
+*    +0.011 * sin(Mm - 4*D)
+
+Add these terms to the Moon's latitude (degrees):
+*    -0.173 * sin(F - 2*D)
+*    -0.055 * sin(Mm - F - 2*D)
+*    -0.046 * sin(Mm + F - 2*D)
+*    +0.033 * sin(F + 2*D)
+*    +0.017 * sin(2*Mm + F)
+
+Add these terms to the Moon's distance (Earth radii):
+*    -0.58 * cos(Mm - 2*D)
+*    -0.46 * cos(2*D)
+
 --
 
 * [Conversion to Azimutal and Topocentric](http://www.stjarnhimlen.se/comp/ppcomp.html#13)
