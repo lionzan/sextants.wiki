@@ -5,8 +5,7 @@ The key to success is to store all the information about starts positions and ma
 Each star needs a position on the sky at a specific instant T0, which we will take J2000 (noon GMT of 1st January 2000) and then the actual position can be calculated easily by time elapsed from that instant J2000.
 
 * [navigation Stars](https://en.wikipedia.org/wiki/List_of_selected_stars_for_navigation)
-* [Stellar Day](https://en.wikipedia.org/wiki/Earth%27s_rotation#Stellar_day)
-Stellar Day = 86,164.098 903 691 seconds
+* [Stellar Day](https://en.wikipedia.org/wiki/Earth%27s_rotation#Stellar_day) = 86,164.098 903 691 seconds
 
 There are 56 stars which are relevant for astronomical navigation and for each of them we will need sidereal Longitude and Latitude at J2000. We will also store Apparent Magnitude, Identifier and Name.
 * **Apparent Magnitude** so to be able to select a subset of stars by Apparent Magnitude
