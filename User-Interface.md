@@ -27,6 +27,7 @@
 * **Horizon Setup** mode
     * L or H short – decrease or increase reading stepwise
     * L or H long – decrease or increase reading fast
+    * OK short – don't change and go to next parameter
     * OK long – confirm and go to next parameter
 * **Magnetic Calibration**
     * OK short – start magnetic calibration
