@@ -83,12 +83,13 @@ For the Sun position we just need to use the Planetary position (above) for the 
 
 That's hard, even with elements, the precision is very low unless using hundreds of parameters. Worth thinking but not implemented yet.
 
-[Moon position from elements to 2 arcminutes](http://www.stjarnhimlen.se/comp/ppcomp.html#9)
-[Moon to 4 arcminutes](http://www.stargazing.net/kepler/moon2.html)
+* [Moon position from elements to 2 arcminutes](http://www.stjarnhimlen.se/comp/ppcomp.html#9)
+* [Moon to 4 arcminutes](http://www.stargazing.net/kepler/moon2.html)
 
-[Conversion to Azimutal and Topocentric](http://www.stjarnhimlen.se/comp/ppcomp.html#13)
-[Apparent size](http://www.stjarnhimlen.se/comp/ppcomp.html#15)
-[Rise and Set times](http://www.stjarnhimlen.se/comp/riset.html)
+
+* [Conversion to Azimutal and Topocentric](http://www.stjarnhimlen.se/comp/ppcomp.html#13)
+* [Apparent size](http://www.stjarnhimlen.se/comp/ppcomp.html#15)
+* [Rise and Set times](http://www.stjarnhimlen.se/comp/riset.html)
 
 
 
