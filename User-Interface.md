@@ -27,12 +27,12 @@
 * **Horizon Setup** mode
     * L or H short – decrease or increase reading stepwise
     * L or H long – decrease or increase reading fast
-    * OK short – don't change and go to next parameter
+    * OK short – confirm and check
     * OK long – confirm and go to next parameter
 * **Magnetic Calibration**
     * L+H – exit **Setup** and back to **Starfinder** or **Results**
     * OK short – start magnetic calibration
-    * OK long – confirm and go to next parameter
+    * OK long – go to next parameter
 * **Z Calibration**
     * L+H – exit **Setup** and back to **Starfinder** or **Results**
     * OK short – start Z calibration – which is a long period in a fixed position (within a non-inertial reference system)
