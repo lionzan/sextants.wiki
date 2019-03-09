@@ -48,6 +48,7 @@ That's hard, even with elements, the precision is very low unless using hundreds
 
 * [Moon position from elements to 2 arcminutes](http://www.stjarnhimlen.se/comp/ppcomp.html#9)
 * [Moon to 4 arcminutes](http://www.stargazing.net/kepler/moon2.html)
+* [super precise](https://www.nrel.gov/docs/fy10osti/47681.pdf)
 
 Orbital elements of the Moon:
 *    N = 125.1228 - 0.0529538083 * d
