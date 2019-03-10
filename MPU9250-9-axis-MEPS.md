@@ -13,9 +13,20 @@
 ### Calibration
 * [Paper](https://pdfs.semanticscholar.org/bdb0/bf46154008f9f5ff5b67306fc38e358a50a8.pdf?_ga=2.114943552.674910045.1552171016-1834710453.1552171016) 
 * [Compass and Accelerometer Calibration](https://thecavepearlproject.org/2015/05/22/calibrating-any-compass-or-accelerometer-for-arduino/
-)
 * [Simple Magnetic Calibration](https://github.com/kriswiner/MPU6050/wiki/Simple-and-Effective-Magnetometer-Calibration)
 * [Magnetometer Calibration](https://forum.arduino.cc/index.php?topic=572971.0)
+
+
+According to the excellent work by [Kris Winer](https://github.com/kriswiner/EM7180_SENtral_sensor_hub/blob/master/README.md) the best precision and accuracy achievable is 1° to 2° for heading, and somewhat better for elevation. Considering these are for absolute readings we might be able to do better with relative readings. This is particularly important for the elevation, which for any decent position fix has to be in the order of few minutes of degree, that is 100 times better. One minute in the elevation measure corresponds to 1 mile error in position. One degree is 60 miles!! 
+
+I guess worse case, the instrument will be useful as a starfinder, but with some manipulation we could make it good also for fixing position.
+
+Ideas for getting decent fixing also with poor precision are 
+* Take multiple measures and average among them. But this won't eliminate systematic errors unless they cancel out for opposing azimuths. To be tested.
+* Take the horizon before the star for each measure, assuming the error remains constant for elevation movement with same azimuth. Apparently this might work since accuracy is normally high even if precision is low. To be tested.
+
+
+
 ### Calculations
 * [Attitude (Declination)](http://www.chrobotics.com/library/attitude-estimation)
 ### General
