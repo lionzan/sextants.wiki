@@ -15,6 +15,8 @@
 * [Compass and Accelerometer Calibration](https://thecavepearlproject.org/2015/05/22/calibrating-any-compass-or-accelerometer-for-arduino/
 * [Simple Magnetic Calibration](https://github.com/kriswiner/MPU6050/wiki/Simple-and-Effective-Magnetometer-Calibration)
 * [Magnetometer Calibration](https://forum.arduino.cc/index.php?topic=572971.0)
+* [Accelerometer and Gyroscope Calibration](http://wired.chillibasket.com/2015/01/calibrating-mpu6050/)
+
 
 
 According to the excellent work by [Kris Winer](https://github.com/kriswiner/EM7180_SENtral_sensor_hub/blob/master/README.md) the best precision and accuracy achievable is 1° to 2° for heading, and somewhat better for elevation. Considering these are for absolute readings we might be able to do better with relative readings. This is particularly important for the elevation, which for any decent position fix has to be in the order of few minutes of degree, that is 100 times better. One minute in the elevation measure corresponds to 1 mile error in position. One degree is 60 miles!! 
