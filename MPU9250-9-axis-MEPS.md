@@ -12,9 +12,10 @@
 
 ### Calibration
 * [Paper](https://pdfs.semanticscholar.org/bdb0/bf46154008f9f5ff5b67306fc38e358a50a8.pdf?_ga=2.114943552.674910045.1552171016-1834710453.1552171016) 
-* [Compass and Accelerometer Calibration](https://thecavepearlproject.org/2015/05/22/calibrating-any-compass-or-accelerometer-for-arduino/
+* [Compass and Accelerometer Calibration](https://thecavepearlproject.org/2015/05/22/calibrating-any-compass-or-accelerometer-for-arduino/)
 * [Simple Magnetic Calibration](https://github.com/kriswiner/MPU6050/wiki/Simple-and-Effective-Magnetometer-Calibration)
 * [Magnetometer Calibration](https://forum.arduino.cc/index.php?topic=572971.0)
+* [Other Magnetometer Calibration](https://www.nxp.com/files-static/sensors/doc/app_note/AN4246.pdf)
 * [Accelerometer and Gyroscope Calibration](http://wired.chillibasket.com/2015/01/calibrating-mpu6050/)
 
 
