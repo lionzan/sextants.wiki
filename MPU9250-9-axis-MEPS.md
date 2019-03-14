@@ -11,7 +11,7 @@
 * [Full planet tracking project](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
 * [MPU with ESP32](http://www.esp32learning.com/code/esp32-and-mpu-9250-sensor-example.php)
 
-MPU9250 could be replaced with [ICM20948](http://www.invensense.com/wp-content/uploads/2018/10/AN-000146-v2.0-TDK_Migration_MPU_9250toICM-20948.pdf)
+MPU9250 could be replaced with [ICM20948](http://www.invensense.com/wp-content/uploads/2018/10/AN-000146-v2.0-TDK_Migration_MPU_9250toICM-20948.pdf) here the [info on 20948 and ESP32](https://www.waveshare.com/wiki/10_DOF_IMU_Sensor_(D))
 
 ### Calibration
 * [Paper](https://pdfs.semanticscholar.org/bdb0/bf46154008f9f5ff5b67306fc38e358a50a8.pdf?_ga=2.114943552.674910045.1552171016-1834710453.1552171016) 
