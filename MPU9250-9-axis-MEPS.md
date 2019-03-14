@@ -9,6 +9,7 @@
 * [Sparkfun arduino lib](https://github.com/sparkfun/SparkFun_MPU-9250_Breakout_Arduino_Library)
 * [HowToMechatronics Turtorial](https://howtomechatronics.com/how-it-works/electrical-engineering/mems-accelerometer-gyrocope-magnetometer-arduino/) with different code
 * [Full planet tracking project](https://create.arduino.cc/projecthub/30504/realtime-planet-tracking-system-and-trajectory-prediction-aca8bd)
+* [MPU with ESP32](http://www.esp32learning.com/code/esp32-and-mpu-9250-sensor-example.php)
 
 ### Calibration
 * [Paper](https://pdfs.semanticscholar.org/bdb0/bf46154008f9f5ff5b67306fc38e358a50a8.pdf?_ga=2.114943552.674910045.1552171016-1834710453.1552171016) 
