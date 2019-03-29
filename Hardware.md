@@ -20,3 +20,7 @@
     * [Waterproof Button with Light](https://www.ebay.co.uk/itm/12mm-Waterproof-ON-OFF-LED-Reset-Push-Button-Power-Switch-Metal-Momentary/202307032041)
     * [Waterproof Button with LED - UK](https://www.ebay.co.uk/itm/12V-12mm-LED-Power-Push-Button-Switch-Momentary-Waterproof-Metal-4-Pin-Durable/264031292429)
 * [3X40 Scope](https://www.ebay.co.uk/itm/173243892003)
+
+##PCB
+[PCB production](https://jlcpcb.com/)
+[PCB design](http://docs.kicad-pcb.org/5.1.0/en/pcbnew/pcbnew.html) and sw on Mac
