@@ -22,6 +22,7 @@
             * [[Magnetic Declination]]
         * [[Modules]]
             * [[Arduino Pro Mini]]
+            * [[ESP32]]
             * [[MPU9250 9-axis MEPS]]
             * [[OLED Display]]
             * [[Clock Module]]
