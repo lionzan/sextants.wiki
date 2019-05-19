@@ -24,6 +24,7 @@
             * [[Arduino Pro Mini]]
             * [[ESP32]]
             * [[MPU9250 9-axis MEPS]]
+            * [[BNO-055 10 degrees]]
             * [[OLED Display]]
             * [[Clock Module]]
             * [[Memory Module]]
