@@ -11,6 +11,10 @@
 
 The key to success is to store all the information about starts positions and magnetic declination in the most efficient possible way since Arduino does not have much memory to play with.
 
+### Formulas
+* [sidereal time at location](https://www.aa.quae.nl/en/reken/sterrentijd.html)
+* [star position in azi/ele](https://warwick.ac.uk/fac/sci/physics/research/astro/local_info/mpags/observing.pdf)
+
 ### Stars
 
 Each star needs a position on the sky at a specific instant T0, which we will take J2000 (noon GMT of 1st January 2000) and then the actual position can be calculated easily by time elapsed from that instant J2000.
